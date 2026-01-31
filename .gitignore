@@ -1,0 +1,20 @@
+# SQL Server database files
+*.mdf
+*.ldf
+*.ndf
+
+# Backups
+*.bak
+
+# Log files
+*.log
+
+# Temp files
+*.tmp
+
+# Power BI autosave files
+*.pbix.autosave
+
+# OS junk
+.DS_Store
+Thumbs.db

@@ -72,7 +72,7 @@ The Power BI dashboard enables:
 ## Repository Structure
 /sql → database creation & transformations
 /powerbi → dashboard file
-/data → source datasets (if included)
+/data → source datasets
 README.md → project documentation
 
 ## Author
